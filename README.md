@@ -2,7 +2,7 @@
 - 👀 I’m interested in ancient history
 - 🌱 I’m currently learning python
 - 💞️ I’m looking to collaborate on nothing at the moment
-- 📫 How to reach me secret007@nym.hush.com
+
 
 
 <!---
