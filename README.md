@@ -2,7 +2,8 @@
 - 👀 I’m interested in ancient history
 - 🌱 I currently head up Quanterev Research
 - I sometimes use Lord Byron in my developer comments
-
+- It makes code review more softening. An observation
+- takes the edge off tension and makes a room feel gentler.
 
 <!---
 davidjtaylor-usa/davidjtaylor-usa is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
