@@ -1,6 +1,7 @@
 - 👋 Hi, I’m @davidjtaylor-usa
 - 👀 I’m interested in ancient history
 - 🌱 I currently head up Quanterev Research
+- I sometimes use Lord Byron in my developer comments
 
 
 <!---
