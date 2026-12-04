@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @davidjtaylor-usa
 - 👀 I’m interested in ancient history
-- 🌱 I’m currently head up Quanterev Research
+- 🌱 I currently head up Quanterev Research
 
 
 <!---
